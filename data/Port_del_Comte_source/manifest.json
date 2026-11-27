@@ -1,0 +1,70 @@
+{
+  "provider": "Institut Cartogràfic i Geològic de Catalunya (ICGC)",
+  "dataset": "Model 3D d’aqüífers del Port del Comte v1.0 (2024)",
+  "crs": "EPSG:25831; elevation relative to mean sea level at Alacant",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://visors.icgc.cat/recursos-geologics-3D/",
+  "metadata_url": "https://catalegs.ide.cat/geonetwork/geonetwork/api/records/model-3d-aquifers-port-comte-v1r0",
+  "upstream_vtk_zip_sha256": "d5b93b3dd84efa059134d83f16d2a839ebe85bd5e5e1b4bd50122d5a6b88a49a",
+  "files": [
+    {
+      "official_zip_path": "Model Port del Comte/Horitzons litològics/01_Sostre Fm. Corones - Base de Fm.Penya/01_Sostre_Fm._Corones_-_Base_de_Fm.Penya.vtk",
+      "local_file": "data/Port_del_Comte_source/top_corones.vtk",
+      "size_bytes": 554280,
+      "sha256": "31743c2c4feca1cd7c5baac042f2c008616387c26f0ea169a10ff7662b7a6eb3"
+    },
+    {
+      "official_zip_path": "Model Port del Comte/Topografia/Superfície topogràfica/Superf_cie_topogr_fica.vtk",
+      "local_file": "data/Port_del_Comte_source/topography.vtk.gz",
+      "size_bytes": 13555645,
+      "sha256": "b04eb4a04ba72cd0ab26b16300237f05a823ab46400a5fc52393c8823daec8ad",
+      "compression": "gzip",
+      "decoded_filename": "topography.vtk",
+      "decoded_size_bytes": 39311085,
+      "decoded_sha256": "43953cb2ba64cc518def42906336df46d878553d8d92a42f8f8872313e70954c"
+    },
+    {
+      "official_zip_path": "Model Port del Comte/Horitzons litològics/03_Sostre Garumnià- Base de Fm.Cadí/03_Sostre_Garumni_-_Base_de_Fm.Cad_.vtk",
+      "local_file": "data/Port_del_Comte_source/base_cadi.vtk",
+      "size_bytes": 452015,
+      "sha256": "f1156fee04d26c137d522292ca643f6f7be7dcca245771b3a1215265af19d654"
+    },
+    {
+      "official_zip_path": "Model Port del Comte/Horitzons litològics/02_Sostre Fm. Cadí - Base de Fm.Corones/02_Sostre_Fm._Cad__-_Base_de_Fm.Corones.vtk",
+      "local_file": "data/Port_del_Comte_source/contact_cadi_corones.vtk",
+      "size_bytes": 524016,
+      "sha256": "eb7ecb3a614a1af61b7bbf0364c177286d667818f1437c35da7b1227a945478b"
+    },
+    {
+      "official_zip_path": "Model Port del Comte/Surgències càrstiques/Font Can Sala/Font_Can_Sala.vtk",
+      "local_file": "data/Port_del_Comte_source/spring_can_sala.vtk",
+      "size_bytes": 214,
+      "sha256": "3f1a0793a606cc02530dc25b1fa34fdc4d6f93a995d4ae68e9ffee446208c355"
+    },
+    {
+      "official_zip_path": "Model Port del Comte/Surgències càrstiques/Font Sant Quintí/Font_Sant_Quint_.vtk",
+      "local_file": "data/Port_del_Comte_source/spring_sant_quinti.vtk",
+      "size_bytes": 214,
+      "sha256": "cb2d6868d9cd06e0e11b6a8978b4e2d4e39d1b5a1208f27e6303f2b168743f3a"
+    },
+    {
+      "official_zip_path": "Model Port del Comte/Surgències càrstiques/Font Aiguaneix/Font_Aiguaneix.vtk",
+      "local_file": "data/Port_del_Comte_source/spring_aiguaneix.vtk",
+      "size_bytes": 214,
+      "sha256": "d08f0b26fc921254d058facf8c83b9b98ea3f711453e14d8b7b89a4db00094a3"
+    },
+    {
+      "official_zip_path": "Model Port del Comte/Surgències càrstiques/Fonts del Cardener/Fonts_del_Cardener.vtk",
+      "local_file": "data/Port_del_Comte_source/spring_cardener.vtk",
+      "size_bytes": 214,
+      "sha256": "906b0b1a3d2e2a7c99b2ea3f1a1a570bb182d091f78afa718c4c71d5eb6eea3f"
+    },
+    {
+      "official_zip_path": "Model Port del Comte/Surgències càrstiques/Font d'Andana (Font de Padrinàs)/Font_d_Andana__Font_de_Padrin_s_.vtk",
+      "local_file": "data/Port_del_Comte_source/spring_andana.vtk",
+      "size_bytes": 214,
+      "sha256": "cc14d06df5f15967d7664b9b928c1ddd5975f3c8ccaf495b6ca5098b681be987"
+    }
+  ]
+}

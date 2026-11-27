@@ -1,0 +1,50 @@
+{
+  "name": "Case III - Port del Comte with Cadí and Corones Lithology Constraints",
+  "seed": 2026111601,
+  "realizations": 9,
+  "steps": 40,
+  "domain": {
+    "extent_m": [4000.0, 2000.0, 1200.0],
+    "spacing_m": 100.0,
+    "jitter_fraction": 0.3,
+    "max_edge_length_factor": 1.95,
+    "max_nodes": 15000
+  },
+  "inlets_m": [[2600, 1000, 900], [3200, 500, 700], [3800, 1500, 800]],
+  "outlets_m": [[800, 700, 400]],
+  "geology": {
+    "volume": {
+      "path": "data/port_cadi_corones_100m.npz",
+      "use_analytic_guides": false,
+      "units": {
+        "0": {"name": "Outside selected units or unclassified", "karstifiable": false},
+        "1": {"name": "Cadí carbonate unit", "karstifiable": true,
+              "hydraulic_factor": 1.0, "dissolution_factor": 1.0,
+              "initial_radius_factor": 1.0, "route_cost_factor": 1.0},
+        "2": {"name": "Corones carbonate unit", "karstifiable": true,
+              "hydraulic_factor": 0.65, "dissolution_factor": 0.7,
+              "initial_radius_factor": 0.8, "route_cost_factor": 1.3}
+      }
+    },
+    "heterogeneity_strength": 0.7,
+    "heterogeneity_smoothing_cells": 0.85,
+    "bedding": {"intercept_m": 3.7, "slope_x": 0.16, "slope_y": -0.1,
+                "width_m": 0.85, "strength": 0.65},
+    "joint": {"intercept_m": 3.3, "slope_x": 0.22, "slope_z": 0.13,
+              "width_m": 0.9, "strength": 0.45}
+  },
+  "physics": {
+    "recharge_m3_s": 0.00003,
+    "background_radius_m": 0.00055,
+    "minimum_radius_m": 0.0001,
+    "maximum_initial_radius_m": 0.0035,
+    "reaction_rate_m_s": 3e-9,
+    "molar_volume_m3_mol": 3.69e-5,
+    "inlet_concentration_mol_m3": 0.2,
+    "equilibrium_concentration_mol_m3": 1.0,
+    "time_step_years": 10.0
+  },
+  "routing": {"initial_boost": 1.1, "update_interval": 10,
+              "prior_factor": 0.99, "turn_weight_m": 1.8},
+  "extraction": {"minimum_outlet_share": 0.15, "length_weight_m_inv": 0.0003}
+}

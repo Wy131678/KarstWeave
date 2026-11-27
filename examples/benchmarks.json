@@ -1,0 +1,62 @@
+{
+  "case_01_config": {
+    "case": "1",
+    "first_seed": 2026111203,
+    "steps": 80,
+    "recharge_m3_s": 0.000002,
+    "candidate_edges": [3722, 3690, 3730, 3728, 3757, 3709],
+    "centerline_edges": [9, 8, 8, 9, 9, 8],
+    "cycles": 0,
+    "outlet_fractions": [1.0],
+    "centerline_length_range_m": [10.94, 11.47]
+  },
+  "case_02_active": {
+    "case": "2",
+    "first_seed": 2026111203,
+    "steps": 240,
+    "recharge_m3_s": 0.00001,
+    "candidate_edges": [10480],
+    "centerline_edges": [92],
+    "cycles": 4,
+    "outlet_fractions": [0.467, 0.317, 0.216],
+    "initial_tree_edges": 24,
+    "final_tree_edges": 40,
+    "accepted_route_updates": 3,
+    "significant_routes": 10,
+    "extraction_thresholds": [
+      {"threshold": 0.05, "significant_routes": 12, "edges": 113, "cycles": 8},
+      {"threshold": 0.15, "significant_routes": 10, "edges": 92, "cycles": 4},
+      {"threshold": 0.30, "significant_routes": 7, "edges": 72, "cycles": 0}
+    ]
+  },
+  "case_02_near_zero_reaction": {
+    "case": "2",
+    "first_seed": 2026111203,
+    "steps": 240,
+    "recharge_m3_s": 0.00001,
+    "candidate_edges": [10480],
+    "centerline_edges": [65],
+    "cycles": 2,
+    "outlet_fractions": [0.713, 0.262, 0.026],
+    "initial_tree_edges": 24,
+    "final_tree_edges": 24,
+    "accepted_route_updates": 0
+  },
+  "case_03_port_del_comte": {
+    "case": "3",
+    "first_seed": 2026111601,
+    "steps": 40,
+    "recharge_m3_s": 0.00003,
+    "candidate_edges": [21219, 21651, 21315, 21489, 21533, 21403, 21533, 21216, 21580],
+    "centerline_edges": [52, 73, 39, 63, 53, 73, 69, 46, 73],
+    "cycles": 0,
+    "outlet_fractions": [1.0],
+    "representative": {
+      "unfiltered_candidate_edges": 81467,
+      "initial_volume_m3": 4.49,
+      "final_volume_m3": 11.12,
+      "selected_edge_unit_counts": {"1": 49, "2": 3},
+      "selected_radius_median_mm": [0.90, 1.70]
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Five-inlet, three-outlet example",
+  "seed": 2026111203,
+  "realizations": 1,
+  "steps": 240,
+  "domain": {
+    "extent_m": [12.0, 12.0, 8.0],
+    "spacing_m": 1.0,
+    "jitter_fraction": 0.3,
+    "max_edge_length_factor": 1.95,
+    "max_nodes": 10000
+  },
+  "inlets_m": [[12, 1, 6], [12, 3, 6], [12, 6, 6], [12, 9, 6], [12, 11, 6]],
+  "outlets_m": [[0, 2, 2], [0, 6, 2], [0, 10, 2]],
+  "geology": {
+    "volume": {
+      "path": "",
+      "use_analytic_guides": true,
+      "units": {
+        "0": {"name": "Non-karstifiable rock", "karstifiable": false},
+        "1": {"name": "Limestone", "karstifiable": true, "hydraulic_factor": 1.0, "dissolution_factor": 1.0, "initial_radius_factor": 1.0, "route_cost_factor": 1.0},
+        "2": {"name": "Weakly karstifiable carbonate rock", "karstifiable": true, "hydraulic_factor": 0.4, "dissolution_factor": 0.5, "initial_radius_factor": 0.8, "route_cost_factor": 1.5}
+      }
+    },
+    "heterogeneity_strength": 0.7,
+    "heterogeneity_smoothing_cells": 0.85,
+    "bedding": {
+      "intercept_m": 3.7,
+      "slope_x": 0.16,
+      "slope_y": -0.10,
+      "width_m": 0.85,
+      "strength": 0.65
+    },
+    "joint": {
+      "intercept_m": 3.3,
+      "slope_x": 0.22,
+      "slope_z": 0.13,
+      "width_m": 0.9,
+      "strength": 0.45
+    }
+  },
+  "physics": {
+    "recharge_m3_s": 1e-5,
+    "background_radius_m": 0.00055,
+    "minimum_radius_m": 0.00010,
+    "maximum_initial_radius_m": 0.0035,
+    "reaction_rate_m_s": 3e-9,
+    "molar_volume_m3_mol": 3.69e-5,
+    "inlet_concentration_mol_m3": 0.2,
+    "equilibrium_concentration_mol_m3": 1.0,
+    "time_step_years": 10.0
+  },
+  "routing": {
+    "initial_boost": 1.1,
+    "update_interval": 20,
+    "prior_factor": 0.99,
+    "turn_weight_m": 1.8
+  },
+  "extraction": {
+    "minimum_outlet_share": 0.15,
+    "length_weight_m_inv": 0.03
+  }
+}

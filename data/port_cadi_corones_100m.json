@@ -1,0 +1,54 @@
+{
+  "output": "data/port_cadi_corones_100m.npz",
+  "shape": [
+    40,
+    20,
+    12
+  ],
+  "extent_m": [
+    4000.0,
+    2000.0,
+    1200.0
+  ],
+  "spacing_m": [
+    100.0,
+    100.0,
+    100.0
+  ],
+  "world_origin_m": [
+    370000.0,
+    4669000.0,
+    700.0
+  ],
+  "unit_counts": {
+    "0": 6424,
+    "1": 2895,
+    "2": 281
+  },
+  "sources": [
+    {
+      "kind": "between",
+      "code": 1,
+      "top": "data/Port_del_Comte_source/contact_cadi_corones.vtk",
+      "base": "data/Port_del_Comte_source/base_cadi.vtk",
+      "selected_voxels": 2895
+    },
+    {
+      "kind": "between",
+      "code": 2,
+      "top": "data/Port_del_Comte_source/top_corones.vtk",
+      "base": "data/Port_del_Comte_source/contact_cadi_corones.vtk",
+      "selected_voxels": 281
+    },
+    {
+      "kind": "topographic_clip",
+      "file": "data/Port_del_Comte_source/topography.vtk.gz",
+      "compression": "gzip",
+      "decoded_sha256": "43953cb2ba64cc518def42906336df46d878553d8d92a42f8f8872313e70954c",
+      "removed_voxels": 0
+    }
+  ],
+  "sha256": "194e2e50c1b7159f4978bf36b7af94a9cac7e0137768c83c6a5f5bf95ff2580a",
+  "source_manifest": "data/Port_del_Comte_source/manifest.json",
+  "source_data_license": "CC-BY-4.0"
+}

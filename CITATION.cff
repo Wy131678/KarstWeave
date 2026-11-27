@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the KarstWeave version used in your study.
+title: KarstWeave
+type: software
+version: "0.2.0"
+authors:Ershierhuasheng
+  - name: KarstWeave
